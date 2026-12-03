@@ -5,7 +5,7 @@ const PORT = Number(process.env.PORT ?? 3000);
 if (!Number.isInteger(PORT) || PORT < 1 || PORT > 65535) {
   throw new Error("PORT wajib integer 1-65535.");
 }
-const HOST = process.env.HOST ?? "127.0.0.1";
+const HOST = process.env.HOST ?? "0.0.0.0";
 if (!["127.0.0.1", "0.0.0.0"].includes(HOST)) {
   throw new Error("HOST wajib 127.0.0.1 atau 0.0.0.0.");
 }
